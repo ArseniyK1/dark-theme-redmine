@@ -41,7 +41,7 @@ html[data-simplex-dark] :is(
   #content .tabs ul li a, table.list th, .table-list-header, table.list tr.group > td,
   table.cal thead th, table.cal td.week-number, .gantt_hdr[style*="background"],
   .ui-widget-header, .ui-state-default, .ui-widget-content .ui-state-default,
-  .pagination .current, .pagination a, .wiki table th, .wiki code
+  .pagination .current, .pagination a, .wiki table th
 ) {
   background-color: var(--simplex-raised) !important;
   color: var(--simplex-text) !important;
@@ -66,6 +66,38 @@ html[data-simplex-dark] a:any-link {
 
 html[data-simplex-dark] .wiki a:visited {
   color: var(--simplex-visited) !important;
+}
+
+html[data-simplex-dark] .wiki code:not(pre code) {
+  background-color: var(--simplex-raised) !important;
+  border-color: var(--simplex-border) !important;
+  color: var(--simplex-text) !important;
+}
+
+html[data-simplex-dark] .wiki pre :is(code, .syntaxhl),
+html[data-simplex-dark] .wiki :is(pre.syntaxhl, pre .syntaxhl) span {
+  background-color: transparent !important;
+  color: inherit !important;
+}
+
+html[data-simplex-dark] .wiki :is(pre.syntaxhl, pre .syntaxhl) :is(.s, .sa, .sb, .sc, .dl, .sd, .s1, .s2, .se, .sh, .si, .sr, .ss, .sx) {
+  color: var(--simplex-success) !important;
+}
+
+html[data-simplex-dark] .wiki :is(pre.syntaxhl, pre .syntaxhl) :is(.m, .mb, .mf, .mh, .mi, .mo, .il) {
+  color: var(--simplex-warning) !important;
+}
+
+html[data-simplex-dark] .wiki :is(pre.syntaxhl, pre .syntaxhl) :is(.k, .kc, .kd, .kn, .kp, .kr, .kt, .nt, .na) {
+  color: var(--simplex-link) !important;
+}
+
+html[data-simplex-dark] .wiki :is(pre.syntaxhl, pre .syntaxhl) :is(.c, .ch, .cm, .cp, .cpf, .c1, .cs) {
+  color: var(--simplex-muted) !important;
+}
+
+html[data-simplex-dark] .wiki :is(pre.syntaxhl, pre .syntaxhl) .err {
+  color: var(--simplex-danger) !important;
 }
 
 html[data-simplex-dark] :is(.author, .journal .details, .pagination .items, .description .meta,
@@ -125,6 +157,17 @@ html[data-simplex-dark] :is(table.list tbody tr.context-menu-selection,
   table.list tbody tr.context-menu-selection:hover, #content .tabs ul li a.selected,
   .ui-datepicker .ui-state-active) {
   background-color: var(--simplex-selected) !important;
+  color: var(--simplex-text) !important;
+}
+
+html[data-simplex-dark] #main-menu .menu-children,
+html[data-simplex-dark] #main-menu .menu-children li > a {
+  background-color: var(--simplex-raised) !important;
+  border-color: var(--simplex-border) !important;
+}
+
+html[data-simplex-dark] #main-menu .menu-children li > a:is(:hover, :focus-visible) {
+  background-color: var(--simplex-hover) !important;
   color: var(--simplex-text) !important;
 }
 
