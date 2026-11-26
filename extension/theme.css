@@ -5,6 +5,8 @@ html[data-simplex-dark] {
   --simplex-raised: #303030;
   --simplex-hover: #404040;
   --simplex-selected: #25466a;
+  --simplex-issue-bg: #2b3542;
+  --simplex-issue-border: #4b5e74;
   --simplex-text: #f0f0f0;
   --simplex-muted: #b3b3b3;
   --simplex-border: #484848;
@@ -26,13 +28,19 @@ html[data-simplex-dark] :is(body, #wrapper, #main, #content, #footer) {
 }
 
 html[data-simplex-dark] :is(
-  #login-form, .box, div.issue,
+  #login-form, .box,
   .drdn-content, #context-menu ul, .ui-widget-content, .ui-autocomplete,
   .tribute-container ul, .jstBlock .jstEditor, .wiki pre
 ) {
   background-color: var(--simplex-surface) !important;
   color: var(--simplex-text) !important;
   border-color: var(--simplex-border) !important;
+}
+
+html[data-simplex-dark] #content div.issue {
+  background-color: var(--simplex-issue-bg) !important;
+  border-color: var(--simplex-issue-border) !important;
+  color: var(--simplex-text) !important;
 }
 
 html[data-simplex-dark] :is(
